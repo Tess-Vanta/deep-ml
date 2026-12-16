@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:22:04.823Z",
+  "generated_at": "2026-12-16T04:35:09.515Z",
   "items": {
     "math:10": {
       "kind": "math",
@@ -390,6 +390,19 @@
       "path": "problems/1268-tensor-puzzle-ones-vector-from-first-principles",
       "first_solved_at": "2026-12-16T04:22:04.148Z",
       "last_pushed_at": "2026-12-16T04:22:04.148Z",
+      "language": "python",
+      "lines": 8
+    },
+    "problem:1269": {
+      "kind": "problem",
+      "id": "1269",
+      "title": "Tensor Puzzle: Sum a Vector with a Dot Product",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1269",
+      "path": "problems/1269-tensor-puzzle-sum-a-vector-with-a-dot-product",
+      "first_solved_at": "2026-12-16T04:35:08.678Z",
+      "last_pushed_at": "2026-12-16T04:35:08.678Z",
       "language": "python",
       "lines": 8
     }
