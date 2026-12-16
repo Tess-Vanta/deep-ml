@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:18:22.469Z",
+  "generated_at": "2026-12-16T04:22:04.823Z",
   "items": {
     "math:10": {
       "kind": "math",
@@ -379,6 +379,19 @@
       "path": "math/0412-condition-numbers-why-the-determinant-lies-about-near-singularity",
       "first_solved_at": "2026-12-16T04:18:21.809Z",
       "last_pushed_at": "2026-12-16T04:18:21.809Z"
+    },
+    "problem:1268": {
+      "kind": "problem",
+      "id": "1268",
+      "title": "Tensor Puzzle: Ones Vector from First Principles",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1268",
+      "path": "problems/1268-tensor-puzzle-ones-vector-from-first-principles",
+      "first_solved_at": "2026-12-16T04:22:04.148Z",
+      "last_pushed_at": "2026-12-16T04:22:04.148Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
