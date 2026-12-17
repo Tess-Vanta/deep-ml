@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:35:09.515Z",
+  "generated_at": "2026-12-17T10:17:30.668Z",
   "items": {
     "math:10": {
       "kind": "math",
@@ -403,6 +403,19 @@
       "path": "problems/1269-tensor-puzzle-sum-a-vector-with-a-dot-product",
       "first_solved_at": "2026-12-16T04:35:08.678Z",
       "last_pushed_at": "2026-12-16T04:35:08.678Z",
+      "language": "python",
+      "lines": 8
+    },
+    "intuition:how-wrong": {
+      "kind": "intuition",
+      "id": "how-wrong",
+      "title": "How wrong is the forecast?",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/how-wrong",
+      "path": "intuition/how-wrong-how-wrong-is-the-forecast",
+      "first_solved_at": "2026-12-17T10:17:29.807Z",
+      "last_pushed_at": "2026-12-17T10:17:29.807Z",
       "language": "python",
       "lines": 8
     }
